@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <title>Mircal</title>
+    </head>
+    <body>
+        <h1>Welcome to mircal..!</h1>
+        <form method="post">
+            {% csrf_token %}
+            <label for="studentname">Studentname : </label>
+            <input type="text" name="name" id="studentname" required>
+            <br>
+            <label for="sub1">Subject1 : </label>
+            <input type="text" name="sub1" id="sub1" required>
+            <br>
+            <label for="sub2">Subject2 : </label>
+            <input type="text" name="sub2" id="sub2" required>
+            <br>
+            <label for="sub3">Subject3 : </label>
+            <input type="text" name="sub3" id="sub3" required>
+            <br>
+            <label for="sub4">Subject4 : </label>
+            <input type="text" name="sub4" id="sub4" required>
+            <br>
+            <label for="sub5">Subject5 : </label>
+            <input type="text" name="sub5" id="sub5" required>
+            <br>
+            <input type="submit" value="Submit">
+        </form>    
+    </body>
+</html>

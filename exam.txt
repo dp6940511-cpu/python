@@ -1,0 +1,146 @@
+Here are **important practical exam questions** for Python based on your syllabus.
+
+# 1. List Programs
+
+1. Create a list and print all elements.
+2. Find the largest and smallest element in a list.
+3. Sort a list in ascending and descending order.
+4. Count even and odd numbers in a list.
+5. Remove duplicate elements from a list.
+6. Insert an element at a specific position.
+7. Merge two lists.
+8. Find the sum and average of list elements.
+9. Reverse a list.
+10. Search an element in a list.
+
+# 2. Tuple Programs
+
+1. Create a tuple and print its elements.
+2. Find the length of a tuple.
+3. Count occurrences of an element in a tuple.
+4. Find the maximum and minimum value in a tuple.
+5. Convert a tuple into a list.
+6. Concatenate two tuples.
+7. Check whether an element exists in a tuple.
+8. Slice a tuple.
+
+# 3. Set Programs
+
+1. Create a set and add elements.
+2. Remove elements from a set.
+3. Find union of two sets.
+4. Find intersection of two sets.
+5. Find difference between two sets.
+6. Find symmetric difference of two sets.
+7. Check whether one set is a subset of another.
+8. Remove duplicate elements from a list using a set.
+
+# 4. Dictionary Programs
+
+1. Create a dictionary of student details.
+2. Add a new key-value pair.
+3. Update a value in a dictionary.
+4. Delete a key from a dictionary.
+5. Display all keys and values.
+6. Count frequency of characters in a string using a dictionary.
+7. Store marks of 5 students and find the topper.
+8. Sort a dictionary by keys.
+9. Merge two dictionaries.
+10. Convert two lists into a dictionary.
+
+# 5. User Defined Function (UDF) Programs
+
+1. Write a function to find factorial of a number.
+2. Write a function to check prime number.
+3. Write a function to find Fibonacci series.
+4. Write a function to find maximum of three numbers.
+5. Write a function to check palindrome.
+6. Write a function to find sum of digits.
+7. Write a function to calculate area of a circle.
+8. Write a recursive function for factorial.
+9. Write a function to count vowels in a string.
+10. Write a function to check Armstrong number.
+
+# 6. Class and Object Programs
+
+1. Create a class `Student` with name and marks.
+2. Create a class `Rectangle` to find area and perimeter.
+3. Create a class `BankAccount` for deposit and withdrawal.
+4. Create a class `Employee` and display employee details.
+5. Create a class `Calculator` for arithmetic operations.
+6. Create a class `Circle` to find area and circumference.
+7. Create a class `Car` with brand and model.
+8. Create a class `Person` and display details using objects.
+9. Create a class `Book` and print book information.
+10. Create a class using constructor (`__init__`).
+
+# 7. String Programs
+
+1. Reverse a string.
+2. Check whether a string is palindrome.
+3. Count vowels and consonants.
+4. Count words in a string.
+5. Convert string to uppercase and lowercase.
+6. Find the frequency of characters.
+7. Remove spaces from a string.
+8. Replace a word in a string.
+9. Check whether two strings are anagrams.
+10. Find the length of a string without using `len()`.
+
+# 8. File Handling Programs
+
+1. Create and write data into a file.
+2. Read data from a file.
+3. Append data to a file.
+4. Count the number of lines in a file.
+5. Count words in a file.
+6. Count characters in a file.
+7. Copy contents from one file to another.
+8. Search a word in a file.
+9. Count vowels in a file.
+10. Store student information in a file.
+
+# 9. Math Function Programs
+
+Using the `math` module:
+
+1. Find square root of a number.
+2. Find power of a number.
+3. Find factorial using `math.factorial()`.
+4. Find GCD using `math.gcd()`.
+5. Find `sin()`, `cos()`, and `tan()`.
+6. Find `ceil()` and `floor()`.
+7. Find logarithm using `math.log()`.
+8. Find value of `pi`.
+9. Convert degrees to radians.
+10. Generate absolute value using `fabs()`.
+
+# 10. Date and Time Function Programs
+
+Using `datetime` module:
+
+1. Display current date and time.
+2. Display only current date.
+3. Display only current time.
+4. Find the difference between two dates.
+5. Add days to the current date.
+6. Find age from date of birth.
+7. Display day, month, and year separately.
+8. Print current weekday.
+9. Format date using `strftime()`.
+10. Create a digital clock using Python.
+
+# Most Important Questions for Practical Exam ⭐
+
+* Factorial using function
+* Prime number using function
+* Fibonacci series
+* Bank Account using class and object
+* Student management using dictionary
+* Palindrome string
+* File read/write program
+* List sorting
+* Set union and intersection
+* Current date and time program
+
+These are the questions most commonly asked in FY BBA/BCA practical exams.

@@ -1,0 +1,13 @@
+string function:
+
+string.h
+
+function	full form		implemntation	return
+strlwr	string lower	strlwr(string)	string
+strupr	string upper	strupr(string)	string
+strrev	string reverse	strrev(string)	string
+strlen	string length	strlen(string)	int
+strcmp	string compare	strcmp(str,str)	int 0=same 0> 0< diff
+strcpy	string copy		strcpy(e.str , str)	string
+strcat	string concat	strcat(str , str)	string
+

@@ -1,0 +1,8 @@
+Rn	Name	Sub1	Sub2	Sub3	Sub4	Sub5	Max	Min	Total	Per		Grade	Result
+1	dhruvi	33		66		88		99		89		99	33	375		75.0		C	ATKT
+2	rajvi	33		55		44		33		77		77	33	242		48.4		E	ATKT
+3	vrushbh	99		98		99		96		3		99	3	395		79.0		C	ATKT
+4	dwarkesh	33		33		99		99		99		99	33	363		72.6		C	ATKT
+5	yashvi	33		33		33		99		99		99	33	297		59.4		D	FAIL
+8	dhruv	55		88		99		44		66		99	44	352		70.4		C	PASS
+6	dax	44		655		66		88		22		655	22	875		175.0		A	ATKT

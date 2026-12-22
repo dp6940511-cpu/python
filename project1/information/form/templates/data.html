@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title>Welcome</title>
+    </head>
+    <body>
+        <div>
+            <a href="{% url 'logout' %}"></a>
+        </div>
+        <h1>user data</h1>
+        <table border="">
+            <tr>
+                <td>Id</td>
+                <td>Name</td>
+                <td>Email</td>
+                <td>Contact</td>
+                <td>Password</td>
+                <td>Gender</td>
+                <td>Country</td>
+                <td>State</td>
+                <td>City</td>
+                <td>Delete</td>
+                <td>edit</td>
+            </tr>
+            {% for form in data %}
+            <tr>
+                <td>{{ form.id }}</td>
+                <td>{{ form.name }}</td>
+                <td>{{ form.email }}</td>
+                <td>{{ form.contact }}</td>
+                <td>{{ form.password }}</td>
+                <td>{{ form.gender }}</td>
+                <td>{{ form.country }}</td>
+                <td>{{ form.state }}</td>
+                <td>{{ form.city }}</td>
+                <td><a href="{% url 'delete' form.id %}">Delete</a></td>
+                <td><a href="{% url 'edit' form.id %}">edit</a></td>
+            </tr>
+            {% endfor %}
+        </table>
+    </body>
+</html>

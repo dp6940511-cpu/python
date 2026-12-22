@@ -1,0 +1,46 @@
+Bank Managemet:
+if loop switch goto break continue
+
+1 : create saveing account	=	10000
+2 : create current account	=	15000
+Enter Your Choice: 1
+
+Create Your Password:( min 4 digit )  |  3try
+Exit
+
+B=15000-10000
+
+Your Account open Successfull
+
+1 . deposite amount
+2 . withdrwal amount
+3 . check balance
+4 . exit
+
+Enetr Your Choice:1
+Enter Password:
+Enter Depoiste amount:15000
+
+1 . deposite amount
+2 . withdrwal amount
+3 . check balance
+4 . exit
+Enetr Your Choice:2
+Enter Password:
+Enter Depoiste amount:10000
+
+1 . deposite amount
+2 . withdrwal amount
+3 . check balance
+4 . exit
+Enetr Your Choice:3
+Enter Password:
+your total balance is :5000
+
+1 . deposite amount
+2 . withdrwal amount
+3 . check balance
+4 . exit
+Enetr Your Choice:4
+exit
+

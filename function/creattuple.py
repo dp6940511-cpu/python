@@ -1,0 +1,9 @@
+l=[11,22,33,44,55]
+ll=[66,77,88,99]
+lll=l+ll
+print(l)
+print(ll)
+print(lll)
+t=()
+t=tuple(lll)
+print(t)

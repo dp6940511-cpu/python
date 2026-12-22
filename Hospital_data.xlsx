@@ -1,0 +1,56 @@
+Patient_ID,Name,Age,Gender,Disease,Doctor,Department,Admission_Date,Discharge_Date,Bill,City,Status
+P001,Nisha,50,Female,Fracture,Dr. Mehta,Orthopedic,24-02-2026,27-02-2026,119501,Surat,Discharged
+P002,Mina,64,Female,Heart Disease,Dr. Shah,Cardiology,10-01-2026,15-01-2026,110711,Pune,Discharged
+P003,Krina,51,Female,Fever,Dr. Shah,General,10-02-2026,24-02-2026,143448,Rajkot,Admitted
+P004,Anjali,47,Female,Fracture,Dr. Mehta,Orthopedic,03-01-2026,08-01-2026,137082,Pune,Admitted
+P005,Amit,59,Male,Fracture,Dr. Desai,Orthopedic,27-03-2026,07-04-2026,74675,Vadodara,Admitted
+P006,Ajay,52,Male,Kidney Stone,Dr. Patel,Urology,11-06-2026,15-06-2026,101718,Vadodara,Admitted
+P007,Karan,72,Male,Heart Disease,Dr. Joshi,Cardiology,11-02-2026,17-02-2026,114371,Pune,Discharged
+P008,Rahul,70,Male,Cancer,Dr. Desai,Oncology,20-06-2026,25-06-2026,95117,Pune,Admitted
+P009,Meera,61,Female,Heart Disease,Dr. Patel,Cardiology,09-04-2026,21-04-2026,138939,Rajkot,Admitted
+P010,Isha,57,Female,Fever,Dr. Desai,General,02-02-2026,11-02-2026,109216,Vadodara,Admitted
+P011,Anjali,63,Female,Diabetes,Dr. Patel,Medicine,02-05-2026,14-05-2026,20675,Ahmedabad,Discharged
+P012,Pooja,31,Female,Fever,Dr. Mehta,General,22-05-2026,06-06-2026,145599,Vadodara,Admitted
+P013,Amit,42,Male,Heart Disease,Dr. Joshi,Cardiology,26-06-2026,01-07-2026,112538,Mumbai,Admitted
+P014,Mohan,64,Male,Asthma,Dr. Desai,Pulmonary,12-02-2026,23-02-2026,110815,Vadodara,Admitted
+P015,Sneha,62,Female,Fever,Dr. Joshi,General,16-01-2026,18-01-2026,30084,Surat,Discharged
+P016,Priya,80,Female,Diabetes,Dr. Shah,Medicine,08-03-2026,15-03-2026,29556,Pune,Admitted
+P017,Meera,57,Female,Diabetes,Dr. Patel,Medicine,04-06-2026,15-06-2026,34071,Surat,Discharged
+P018,Rahul,38,Male,Asthma,Dr. Shah,Pulmonary,04-01-2026,14-01-2026,72668,Rajkot,Discharged
+P019,Karan,33,Male,Asthma,Dr. Joshi,Pulmonary,24-04-2026,29-04-2026,138733,Vadodara,Admitted
+P020,Suresh,69,Male,Fever,Dr. Patel,General,22-03-2026,05-04-2026,120068,Rajkot,Admitted
+P021,Rahul,46,Male,Kidney Stone,Dr. Patel,Urology,20-03-2026,30-03-2026,16885,Rajkot,Discharged
+P022,Karan,19,Male,Asthma,Dr. Shah,Pulmonary,30-05-2026,07-06-2026,99821,Vadodara,Discharged
+P023,Meera,69,Female,Diabetes,Dr. Shah,Medicine,19-01-2026,02-02-2026,75197,Mumbai,Admitted
+P024,Vivek,69,Male,Cancer,Dr. Shah,Oncology,04-05-2026,14-05-2026,64347,Pune,Admitted
+P025,Isha,76,Male,Cancer,Dr. Mehta,Oncology,27-04-2026,08-05-2026,57414,Pune,Admitted
+P026,Vinay,64,Male,Asthma,Dr. Patel,Pulmonary,09-05-2026,21-05-2026,51787,Mumbai,Discharged
+P027,Arjun,50,Male,Heart Disease,Dr. Desai,Cardiology,08-04-2026,14-04-2026,74884,Vadodara,Discharged
+P028,Arun,59,Male,Migraine,Dr. Mehta,Neurology,02-01-2026,11-01-2026,118247,Ahmedabad,Admitted
+P029,Sneha,22,Female,Fever,Dr. Patel,General,23-03-2026,01-04-2026,34315,Pune,Discharged
+P030,Anjali,29,Female,Migraine,Dr. Desai,Neurology,07-02-2026,10-02-2026,95517,Vadodara,Admitted
+P031,Meerali,27,Female,Fever,Dr. Shah,General,02-01-2026,12-01-2026,145580,Pune,Admitted
+P032,Deep,40,Male,Asthma,Dr. Shah,Pulmonary,27-05-2026,30-05-2026,6925,Mumbai,Discharged
+P033,Shreya,50,Female,Diabetes,Dr. Mehta,Medicine,28-06-2026,11-07-2026,21100,Vadodara,Admitted
+P034,Rahul,60,Male,Cancer,Dr. Patel,Oncology,10-03-2026,18-03-2026,3679,Vadodara,Discharged
+P035,Mirali,54,Female,Diabetes,Dr. Shah,Medicine,27-04-2026,29-04-2026,94296,Vadodara,Admitted
+P036,Isha,37,Female,Kidney Stone,Dr. Mehta,Urology,01-05-2026,07-05-2026,148157,Pune,Discharged
+P037,Ajay,70,Male,Kidney Stone,Dr. Mehta,Urology,03-04-2026,08-04-2026,49906,Pune,Discharged
+P038,Priya,23,Male,Asthma,Dr. Mehta,Pulmonary,05-05-2026,19-05-2026,107513,Surat,Discharged
+P039,Ajay,31,Male,Cancer,Dr. Mehta,Oncology,18-02-2026,25-02-2026,145993,Surat,Admitted
+P040,Rohan,31,Female,Heart Disease,Dr. Shah,Cardiology,20-05-2026,23-05-2026,75975,Mumbai,Discharged
+P041,Rahul,51,Male,Asthma,Dr. Shah,Pulmonary,30-01-2026,03-02-2026,120865,Surat,Discharged
+P042,Pooja,26,Female,Migraine,Dr. Joshi,Neurology,11-04-2026,13-04-2026,101809,Surat,Admitted
+P043,Deep,19,Female,Migraine,Dr. Desai,Neurology,11-02-2026,13-02-2026,117754,Rajkot,Admitted
+P044,Riya,50,Female,Fracture,Dr. Mehta,Orthopedic,02-01-2026,10-01-2026,107365,Vadodara,Discharged
+P045,Karan,18,Male,Asthma,Dr. Joshi,Pulmonary,16-03-2026,28-03-2026,40543,Surat,Admitted
+P046,Ajay,60,Male,Cancer,Dr. Desai,Oncology,19-01-2026,31-01-2026,44049,Pune,Discharged
+P047,Nisha,31,Female,Cancer,Dr. Patel,Oncology,15-05-2026,20-05-2026,124420,Pune,Discharged
+P048,Rohan,71,Male,Migraine,Dr. Joshi,Neurology,07-05-2026,13-05-2026,89286,Surat,Discharged
+P049,Vivek,32,Male,Cancer,Dr. Shah,Oncology,26-02-2026,12-03-2026,5623,Rajkot,Admitted
+P050,Mohan,37,Male,Migraine,Dr. Joshi,Neurology,14-02-2026,19-02-2026,131914,Surat,Discharged
+P051,Ajay,62,Male,Fracture,Dr. Mehta,Orthopedic,01-03-2026,12-03-2026,31549,Rajkot,Admitted
+P052,Kavya,48,Female,Kidney Stone,Dr. Joshi,Urology,27-02-2026,03-03-2026,143965,Ahmedabad,Discharged
+P053,Priya,38,Female,Fever,Dr. Mehta,General,17-03-2026,29-03-2026,111479,Mumbai,Discharged
+P054,Suresh,31,Male,Migraine,Dr. Mehta,Neurology,13-05-2026,21-05-2026,146281,Vadodara,Discharged
+P055,Anjali,68,Female,Fever,Dr. Desai,General,28-01-2026,07-02-2026,136526,Pune,Discharged

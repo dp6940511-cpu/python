@@ -1,0 +1,72 @@
+name 
+email
+contact
+password
+gender
+hobby
+country
+state
+city
+address
+dob
+id
+
+
+INSERT INTO `st_data`(`name`, `email`, `contact`, `password`, `gender`, `hobby`, `country`, `state`, `city`, `address`, `date of birth`) VALUES ('ravi','ravi2@gmail.com','9987631493','8930','male','cooking','Czech Republic','Prague','Prague','Václav Havel Airport Prague, Aviatická, 161 00 Praha 6, Czechia','2004-02-29')
+
+
+->perform query
+1. SELECT * FROM st_data;
+-dispaly all data that we inserted
+
+2. SELECT id, name FROM st_data;
+-diplay id and name 
+
+3. SELECT id,name FROM st_data ORDER BY dob ASC;
+-display name as a ascending value from dob
+
+4. SELECT id,name FROM st_data ORDER BY dob DESC;
+-display name as a descending value from dob
+
+5. SELECT name,country AS country_name FROM st_data;
+-country name display as a coulmn contry_name
+
+6. SELECT id,name FROM st_data WHERE id > 34;
+-display id after id 34
+
+7. SELECT id,name FROM st_data WHERE name != 'Rohan' AND name != 'Harsh';
+-display id and name but rohan and harsh removed from the name while running query
+
+8. SELECT name FROM st_data WHERE name LIKE 'R%' OR name LIKE '%a';
+-display name that start with "R" or end with "a"
+
+9. SELECT name FROM st_data WHERE name LIKE '%eha%';
+-display name like the same name
+
+10. SELECT id,name FROM st_data WHERE id BETWEEN 5 AND 24;
+-display id between we given id no.
+
+11. SELECT id,name FROM st_data WHERE id IN (1, 4, 7, 8);
+-display id that we given
+
+12. SELECT id,name FROM st_data WHERE dob IS NOT NULL;
+-It shows id and name that dosent have null 
+
+13. SELECT COUNT(*) FROM st_data;
+-display count number of data
+
+14. SELECT COUNT(email) FROM st_data;
+-display count number of email
+
+15. SELECT MIN(date of birth), MAX(date of birth) FROM st_data;
+-it's shows us smallest and larget date of birth
+
+16. SELECT st_data SUM(contact) FROM st_data GROUP BY id;
+
+
+
+
+
+
+
+

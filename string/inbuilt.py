@@ -1,0 +1,48 @@
+# x = abs(3+5j)
+# print(x)
+# x= abs(-7)
+# print(x)
+# a=[1,45,7,0,4,88]
+# print(max(a))
+# print(min(a))
+# print(bin(5))
+# a=8
+# c=8
+# print(bool(a==c))
+# b="dhruvi"
+# d=""
+# print(bool(d))
+# s=sum([1,5,9,8,2])
+# print(s)
+# s=sum([1,2,8,9],5)
+# print(s)
+# s=sum([1 + 2j, 3 + 4j])
+# print(s)
+# s = sum([1 + 2j, 3 + 4j], 2 + 2j)
+# print(s)
+# print(float(8))
+# print(float(3.5))
+# print(float(-7))
+# print(format(3.14, ".2f"))
+# print(format(5,"d"))
+# print(format(2,"b"))
+# print(pow(4,2))
+# print(pow(-4,2))
+# print(pow(4,-2))
+# print(pow(-4,-2))
+# print(pow(4,7,5))
+# a=2+3-4+(5*6)
+# print(a)
+# str1 = "Creative Multimedia"
+# s = slice(0,19,3)
+# s2 = slice(-1,0,-3)
+# str2 = str1[s]
+# str3 = str1[s2]
+# print(str2)
+# print(str3)
+# print(divmod(10,2))
+# x=ord("A")
+# print(x)
+# print(round(44.44444))
+# t=(2,77,33,90,11,8)
+# print(sorted(t))

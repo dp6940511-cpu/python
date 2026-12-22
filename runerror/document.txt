@@ -1,0 +1,20 @@
+ZeroDivisionError		Dividing a number by zero
+NameError		Using a variable that is not defined
+TypeError			Invalid operation between different data types
+ValueError		Invalid value passed to a function
+IndexError			Accessing a list index that does not exist
+KeyError			Accessing a dictionary key that does not exist
+AttributeError		Using an attribute or method that does not exist
+ImportError		Importing a module that cannot be found
+ModuleNotFoundError	Specified module is not installed
+FileNotFoundError		File does not exist
+IOError			Input/output operation failure
+OverflowError		Result too large to be represented
+MemoryError		Program runs out of memory
+RecursionError		Maximum recursion depth exceeded
+KeyboardInterrupt		User interrupts program (Ctrl + C)
+EOFError			Input function reaches end of file
+AssertionError		Assertion statement fails
+RuntimeError		Generic runtime error
+PermissionError		Permission denied for operation
+StopIteration		No more items in an iterator
